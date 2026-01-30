@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Large data files
+temp_data.nc
+*.nc
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary Excel files
+~$*.xlsx
